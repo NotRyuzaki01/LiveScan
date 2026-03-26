@@ -1,0 +1,45 @@
+path: /Users/not_ryuzaki/Downloads/LiveScan/data
+train: images/train
+val: images/val
+test: images/test
+nc: 39
+names:
+- Apple Fresh
+- Apple Rotten
+- Apple Semifresh
+- Apple Semirotten
+- Banana Fresh
+- Banana Rotten
+- Banana Semifresh
+- Banana Semirotten
+- Mango Fresh
+- Mango Rotten
+- Mango Semifresh
+- Mango Semirotten
+- Melon Fresh
+- Melon Rotten
+- Melon Semifresh
+- Melon Semirotten
+- Orange Fresh
+- Orange Rotten
+- Orange Semifresh
+- Orange Semirotten
+- Peach Fresh
+- Peach Rotten
+- Peach Semifresh
+- Peach Semirotten
+- Pear Fresh
+- Pear Rotten
+- Pear Semifresh
+- Pear Semirotten
+- Fresh_Carrot
+- Fresh_Cucumber
+- Fresh_Pepper
+- Fresh_Potato
+- Fresh_Tomato
+- Rotten_Carrot
+- Rotten_Cucumber
+- Rotten_Pepper
+- Rotten_Potato
+- Rotten_Tomato
+- Rottten_Cucumber
